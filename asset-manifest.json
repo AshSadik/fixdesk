@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/fixdesk/static/css/main.88672608.css",
+    "main.js": "/fixdesk/static/js/main.bf6e46f6.js",
+    "static/js/453.d3b42d5d.chunk.js": "/fixdesk/static/js/453.d3b42d5d.chunk.js",
+    "index.html": "/fixdesk/index.html",
+    "main.88672608.css.map": "/fixdesk/static/css/main.88672608.css.map",
+    "main.bf6e46f6.js.map": "/fixdesk/static/js/main.bf6e46f6.js.map",
+    "453.d3b42d5d.chunk.js.map": "/fixdesk/static/js/453.d3b42d5d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.88672608.css",
+    "static/js/main.bf6e46f6.js"
+  ]
+}
